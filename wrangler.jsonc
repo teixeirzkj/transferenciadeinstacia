@@ -1,0 +1,15 @@
+{
+  // Worker na Cloudflare que substitui o deploy estático da Vercel.
+  // Serve public/ e aplica os mesmos headers do vercel.json.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "transferenciadeinstacia",
+  "account_id": "f3e7245919cc3a39981902f7c9d31007",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+}

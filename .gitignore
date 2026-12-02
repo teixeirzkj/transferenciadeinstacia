@@ -6,3 +6,6 @@ node_modules/
 
 # Fluxos por empresa (têm chave de acesso): não versionar
 n8n/empresas/
+
+# Cloudflare
+.wrangler/
