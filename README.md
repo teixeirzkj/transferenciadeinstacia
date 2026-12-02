@@ -2,6 +2,8 @@
 
 Botão (ação personalizada) dentro da conversa no Helena que abre uma tela onde o atendente escolhe outro número da conta. O cliente recebe um modelo de mensagem (template) por esse número e, se marcado, o atendimento atual é concluído.
 
+> **Produção (Cloudflare Workers):** https://transferencia.teteatete.com.br/ (Worker `transferenciadeinstacia`). Também respondem `transferenciadeinstacia.leadsteteatete.workers.dev` e o domínio `*.fredygo.com.br`. Deploy: `wrangler deploy` nesta pasta.
+
 ## Como funciona
 
 ```
